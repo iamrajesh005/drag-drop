@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <title>to-do</title>
+</head>
+<body>
+    <form id="task-form" class="form">
+        <label for="tasky" > enter your task : </label>
+        <input type="text" placeholder="enter here" id="task"/>
+        <button type="submit">submit</button>
+    </form>
+
+    <div class="big-c">
+        <div class="column" data-status="to-do">
+            <h2>To-do</h2>
+            <div class="task-list"></div>
+        </div>
+        <div class="column" data-status="in-progress">
+            <h2>In-progress</h2>
+            <div class="task-list"></div>
+        </div>
+        <div class="column" data-status="completed">
+            <h2>completed</h2>
+            <div class="task-list"></div>
+        </div>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+.big-c{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+.form{
+    display: flex;
+    justify-content: center;
+    padding: 2rem;
+    font-size: 32px;
+}
+.column{
+    min-height: 200px;
+}
+.task-list{
+    display: flex;
+    flex-direction: column;
+    background-color: black;
+    padding: 16px;
+}
+
+
+.task-card {
+    background-color: #00ffff; 
+    padding: 16px;             
+    margin-bottom: 12px;       
+    border-radius: 6px;
+    text-align: center;
+}
